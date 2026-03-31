@@ -90,31 +90,31 @@
     </header>
 
     <!-- Application Form -->
-    <form action="#" class="space-y-8" method="POST" id="applyForm">
+    <form class="space-y-8" id="applyForm">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">이름</label>
-          <input required class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="성함을 입력하세요" type="text"/>
+          <input id="f-name" required class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="성함을 입력하세요" type="text"/>
         </div>
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">이메일 주소</label>
-          <input required class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="example@company.com" type="email"/>
+          <input id="f-email" required class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="example@company.com" type="email"/>
         </div>
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">연락처</label>
-          <input class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="010-0000-0000" type="tel"/>
+          <input id="f-phone" class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="010-0000-0000" type="tel"/>
         </div>
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">소속 기업</label>
-          <input class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="회사명을 입력하세요" type="text"/>
+          <input id="f-company" class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="회사명을 입력하세요" type="text"/>
         </div>
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">직책</label>
-          <input class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="예: 물류 기획팀장" type="text"/>
+          <input id="f-position" class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="예: 물류 기획팀장" type="text"/>
         </div>
         <div class="space-y-2">
           <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">수강 동기</label>
-          <select class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all appearance-none">
+          <select id="f-motivation" class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all appearance-none">
             <option value="">동기를 선택하세요</option>
             <option>실무 역량 강화</option>
             <option>기술 트렌드 파악</option>
@@ -125,20 +125,31 @@
       </div>
       <div class="space-y-2">
         <label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">추가 문의사항 (선택)</label>
-        <textarea class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="교육과정이나 신청에 대해 궁금한 점을 남겨주세요." rows="4"></textarea>
+        <textarea id="f-message" class="w-full px-5 py-4 bg-surface-container-high border-none rounded-lg focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="교육과정이나 신청에 대해 궁금한 점을 남겨주세요." rows="4"></textarea>
       </div>
-      <button class="w-full md:w-auto px-12 py-5 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded-lg text-lg hover:shadow-xl hover:shadow-primary/10 transition-all active:scale-95" type="submit">
+      <button id="submitBtn" class="w-full md:w-auto px-12 py-5 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded-lg text-lg hover:shadow-xl hover:shadow-primary/10 transition-all active:scale-95" type="submit">
         수강 신청하기
       </button>
     </form>
 
-    <!-- Success Message (hidden by default) -->
+    <!-- Success Message -->
     <div id="successMsg" class="hidden mt-8 p-6 bg-surface-container-low rounded-xl border border-outline-variant/20">
       <div class="flex items-center gap-3">
         <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
         <div>
           <p class="font-bold text-primary">신청이 완료되었습니다!</p>
           <p class="text-sm text-on-surface-variant mt-1">담당자가 영업일 기준 1-2일 내에 연락드릴 예정입니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Message -->
+    <div id="errorMsg" class="hidden mt-8 p-6 bg-red-50 rounded-xl border border-red-200">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-red-500" style="font-variation-settings: 'FILL' 1;">error</span>
+        <div>
+          <p class="font-bold text-red-700">오류가 발생했습니다.</p>
+          <p id="errorText" class="text-sm text-red-600 mt-1"></p>
         </div>
       </div>
     </div>
@@ -316,12 +327,48 @@
 </footer>
 
 <script>
-  document.getElementById('applyForm').addEventListener('submit', function(e) {
+  // ⚠️ Railway 배포 후 실제 URL로 교체됩니다
+  const API_BASE = 'https://ax-academy-backend-production.up.railway.app';
+
+  document.getElementById('applyForm').addEventListener('submit', async function(e) {
     e.preventDefault();
-    document.getElementById('successMsg').classList.remove('hidden');
-    this.style.opacity = '0.5';
-    this.style.pointerEvents = 'none';
-    window.scrollTo({ top: document.getElementById('successMsg').offsetTop - 100, behavior: 'smooth' });
+
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = '처리 중...';
+    btn.disabled = true;
+
+    const payload = {
+      name:       document.getElementById('f-name').value.trim(),
+      email:      document.getElementById('f-email').value.trim(),
+      phone:      document.getElementById('f-phone').value.trim(),
+      company:    document.getElementById('f-company').value.trim(),
+      position:   document.getElementById('f-position').value.trim(),
+      motivation: document.getElementById('f-motivation').value,
+      message:    document.getElementById('f-message').value.trim(),
+    };
+
+    try {
+      const res = await fetch(`${API_BASE}/api/apply`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+
+      if (!res.ok) throw new Error(data.error || '알 수 없는 오류');
+
+      document.getElementById('successMsg').classList.remove('hidden');
+      document.getElementById('errorMsg').classList.add('hidden');
+      this.style.opacity = '0.4';
+      this.style.pointerEvents = 'none';
+      window.scrollTo({ top: document.getElementById('successMsg').offsetTop - 100, behavior: 'smooth' });
+
+    } catch (err) {
+      document.getElementById('errorMsg').classList.remove('hidden');
+      document.getElementById('errorText').textContent = err.message;
+      btn.textContent = '수강 신청하기';
+      btn.disabled = false;
+    }
   });
 </script>
 </body>

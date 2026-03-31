@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>물류 및 산업 동향 | AX Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "secondary-container": "#fecb97",
+          "surface-container": "#eeeeec",
+          "outline-variant": "#c2c7cc",
+          "surface-container-low": "#f4f4f2",
+          "outline": "#72787c",
+          "surface-container-high": "#e8e8e6",
+          "surface-container-highest": "#e2e3e1",
+          "on-background": "#1a1c1b",
+          "surface-container-lowest": "#ffffff",
+          "on-primary-container": "#85a4b8",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#accbe0",
+          "background": "#f9f9f7",
+          "secondary": "#7c572d",
+          "on-secondary": "#ffffff",
+          "primary-container": "#1b3a4b",
+          "surface": "#f9f9f7",
+          "on-surface": "#1a1c1b",
+          "primary": "#012435",
+          "on-surface-variant": "#42474c",
+          "tertiary": "#002627",
+          "error": "#ba1a1a",
+        },
+        fontFamily: {
+          "headline": ["Newsreader", "serif"],
+          "body": ["Inter", "sans-serif"],
+          "label": ["Inter", "sans-serif"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+  .hide-scrollbar::-webkit-scrollbar { display: none; }
+  .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  body { font-family: 'Inter', sans-serif; background-color: #f9f9f7; color: #1a1c1b; }
+</style>
+</head>
+<body class="bg-surface text-on-surface">
+
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-[#F9F9F7]/85 backdrop-blur-xl shadow-sm">
+  <div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+    <div class="flex items-center gap-12">
+      <a href="index.html" class="text-2xl font-headline font-bold text-primary">AX Academy</a>
+      <div class="hidden lg:flex items-center gap-8">
+        <a class="text-primary hover:text-secondary transition-colors text-sm" href="about.html">AX 아카데미 소개</a>
+        <a class="text-primary hover:text-secondary transition-colors text-sm" href="curriculum.html">커리큘럼</a>
+        <a class="text-primary hover:text-secondary transition-colors text-sm" href="cases.html">물류 AX 사례</a>
+        <a class="text-secondary font-bold border-b-2 border-secondary pb-1 text-sm" href="insights.html">물류 및 산업 동향</a>
+      </div>
+    </div>
+    <div class="flex items-center gap-6">
+      <div class="relative hidden md:block">
+        <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant/50 text-sm">search</span>
+        <input class="pl-10 pr-4 py-2 bg-surface-container-high rounded-full border-none focus:ring-1 focus:ring-primary text-sm w-56 transition-all" placeholder="Search insights..." type="text"/>
+      </div>
+      <a href="apply.html" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-medium hover:opacity-90 active:scale-95 transition-all text-sm">수강 신청하기</a>
+    </div>
+  </div>
+</nav>
+
+<main class="max-w-screen-2xl mx-auto px-6 py-12">
+
+  <!-- Hero Featured Article -->
+  <section class="mb-16">
+    <div class="relative group overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+        <div class="relative h-[400px] lg:h-[600px] overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaoQ3xq8srVH6peD__guY4bEcP3OgQVpu7ihBj_Xg9vD_VKmyc-PN_kQIhkkr0wBykggN36mUBKQ9fqFdYNcd5SWPvbSg0DKgTNoV24lDCmW0rRpOXbm6aha_mzl55lxNq9klrY89vvaMYy7BnNowA14XARgChKYadQOPal_f92v_3z-sVEkoCk8efkOdcwSdDmyMo_uAfn-NZ_OFd3Iz3-Box75EtniL67iG4rMLJUvRmUeJ94daE5YzP6BWdKHbaVIaGVjo2bxs"
+            alt="컨테이너 터미널"/>
+          <div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+        </div>
+        <div class="p-8 lg:p-16 flex flex-col justify-center bg-surface-container-lowest">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full text-xs font-bold tracking-wider uppercase">Feature Article</span>
+            <span class="text-on-surface-variant text-sm">12 Oct 2024</span>
+          </div>
+          <h1 class="text-4xl lg:text-6xl font-headline font-bold text-primary leading-tight mb-8 italic">
+            The Dawn of Autonomous Logistics: How Generative AI is Rewiring Global Supply Chains
+          </h1>
+          <p class="text-lg text-on-surface-variant mb-10 leading-relaxed max-w-xl">
+            Explore the transformative shift as Large Language Models transition from digital assistants to operational architects in the world's most complex logistics networks.
+          </p>
+          <div class="flex items-center gap-6">
+            <button class="flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4">
+              Read Full Insight
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <span class="text-on-surface-variant text-sm border-l border-outline-variant/30 pl-6">12 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content + Sidebar -->
+  <div class="flex flex-col lg:flex-row gap-12">
+
+    <!-- Content Feed -->
+    <div class="flex-1">
+      <!-- Tag Filter -->
+      <div class="mb-10 flex items-center gap-4">
+        <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-2">
+          <button class="px-6 py-2 rounded-full bg-primary text-on-primary text-sm font-medium whitespace-nowrap">All</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">해운 (Ocean)</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">항공 (Air)</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">내륙운송 (Land)</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">AI</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">정책 (Policy)</button>
+          <button class="px-6 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-highest text-on-surface-variant text-sm font-medium whitespace-nowrap transition-colors">유가 (Oil)</button>
+        </div>
+      </div>
+
+      <!-- Article Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXAkke7wrNrzU4n028raEVEzQNq31UGQ1LX5QvHNeDUgXsFJK9wSuPuidIt6W9wLExNhFexyjNz4FAve4CV7Onzr5KbmsriO8X_Kj7-7FRaBVDlTZVNaIFzDoBy4qgalgMdzUmIrPte49jczqYTCTQDXh79mguAPXbU53fCCB4uL2OEY0ev1ChCGNe6a92lRVm0YmECCj3Rcsi5vwdq28g7YJ6pagNvF4LQ2XoapI4XVgnl-OmIQHbJS7t0_LF_sdapxQYKu8KOGA"
+              alt="항공 화물"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">항공 (Air)</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              Global Air Freight Trends: Demand Resilience Amid Economic Shifts
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.15</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>5 min read</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_anvfb7vMwat0pFNvid1SR9I9iIB-xi09_HQeYhpVGMZxd7nPjoySOIAxexuyR8oHLGMfJmocoQEUN50c-DQNpY9NUTlkeNJS_yx7LtDJ8ELCzhMFdQ9TQVZMwQZWw3s2cFYrZpoi4ORCNT-q7ysH3yLmXbAeCmtDLWWMIABgKqNkXWDiaojYgNu_ZagJPs1EraLvXcJ0ix4Jz10dgeiJCPc7zJyGoUio2jwlBTJwHgC7IG_NUCLb7Pa-iS71F9nvx3GKSRI-hDE"
+              alt="데이터 분석"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">AI</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              Predictive Analytics: Minimizing Empty Miles in Inland Transport
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.12</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>8 min read</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRKA97_IkG15DJaKSBVhXqoyZoNZ0Ar5aFgY-B_YdAqWZyAPn9wTe_z0HXbmknH7TS9KeRtsvP6NfrZDbgfb6P1bl0rnguIRMolPHC0I4nZ7Lgdk341wiSv3IZGN2kwOdJMZncldI_i5KhxNKAOkUU4FM3JwOl__zRv8amA-S6W-xIm9oXZURx2CiYZrsYUgE5Jqdd1GWk7chDOmHV8Z94aHGb2mp4gGNLtGEZ7dWiNk2eyz2EpgIJuNHOcYV9cm_9eaRvEuHP-0g"
+              alt="컨테이너 선박"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">해운 (Ocean)</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              The Baltic Dry Index Spike: Analyzing the Q4 Maritime Outlook
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.10</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>6 min read</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnPMqThy3wUEKsv8pB8ncLcxnyUnEeApfaU2blBAh-iKtUiWZ08C-EiTVm-rpfwNR0e_-d_v0cdwOrg4rG3dKGohkkSP98j4cooMnEdpfUZjgXApyqS0Prs4B1ji-FmTlqtsxVaoA7HEVOOyMr4ypKb4Quz9FDVewR3MRdQvARfEzTD4Aw1W2zszBgFkWrSozBmqvP4hvIqeXSHIVoBGWGEeVDVFBVJDhC-6WUk25AZylHR1yYP5u1YWY9KMFxNwg2ARvjKDNCXL8"
+              alt="정책 회의"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">정책 (Policy)</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              New Environmental Regulations: Impact on Global Ports by 2025
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.08</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>10 min read</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhbC1zF54KGtfANCbQwsLNFI88591jin1bvbkdnWv5OGmVloj5Ipu-r1lxeKHnnS7XiGvI7O9lGU17Cau7_iZh5WR28eAm8vEbqoYmtOBE6Mz9tHsfyIZEkDWYuJMfJA2Skaj1afMkbBRS5y81VGcO1plimT-blGKX0Cov7rBA6xoXpwg82U_b75KEX_tcNRThMWWXumcFLOk9aCfprKjkOcpZh-kY-3KPAbvjxwfh0p1daL7UJYYl6nrn_mZBFzyMzIRPnV9BhuM"
+              alt="AI 칩"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">AI</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              RAG Architecture: Improving Real-time Logistics Documentation
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.05</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>7 min read</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="group">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-low mb-6">
+            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnSbQRW7eJzNivftMjjf9g3ahpwQxO5XomLYW3F8pTlaEBNwjLOS0QMLdauIbCTcACOTf_frF42UYCRDDQtWr5hAqanGqdgWh9uZE_eWm2x1Aqzjr8PT7klmx8LGX9fQXhEa4KE6bjBXfCRxeOu3xrTqrDBnhAJYSpbI5lHrUtCj8IzSGrZhJms1kRlmswPZHqo4Q2SSgfy_JaOSh-Vshs-QWrdLNW363y9y4nBm8Mi_Huf1O4PzPSdJpRRkuOW7L3FuGRXvIlQ64"
+              alt="도로 야간"/>
+          </div>
+          <div class="space-y-3">
+            <span class="text-tertiary font-bold text-xs uppercase tracking-widest">내륙운송 (Land)</span>
+            <h3 class="text-xl font-headline font-bold leading-snug group-hover:text-secondary transition-colors line-clamp-2">
+              The Rise of Electric Freight: Infrastructure Challenges in 2024
+            </h3>
+            <div class="flex items-center gap-4 text-xs text-on-surface-variant font-medium">
+              <span>2024.10.02</span>
+              <span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+              <span>5 min read</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-16 flex justify-center">
+        <button class="px-8 py-3 rounded-full border border-outline-variant/30 text-primary font-bold hover:bg-surface-container-low transition-colors">
+          Load More Articles
+        </button>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="w-full lg:w-80 space-y-8">
+      <!-- Market Data Widget -->
+      <div class="p-6 rounded-xl bg-surface-container-low">
+        <h4 class="text-sm font-bold text-primary mb-6 flex items-center gap-2 uppercase tracking-wider">
+          <span class="material-symbols-outlined text-sm">trending_up</span>
+          Market Data
+        </h4>
+        <div class="space-y-6">
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between items-end">
+              <span class="text-xs text-on-surface-variant font-medium">WTI Oil Price</span>
+              <span class="text-sm font-bold">$71.42 <span class="text-error text-[10px] ml-1">▼ 1.2%</span></span>
+            </div>
+            <div class="h-8 w-full bg-surface-container-lowest rounded flex items-end px-1 py-1">
+              <div class="flex-1 bg-outline-variant/20 h-3 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-4 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-2 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-5 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-3 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-error h-2 mx-px rounded-t-sm"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between items-end">
+              <span class="text-xs text-on-surface-variant font-medium">USD/KRW Rate</span>
+              <span class="text-sm font-bold">1,354.20 <span class="text-tertiary text-[10px] ml-1">▲ 0.4%</span></span>
+            </div>
+            <div class="h-8 w-full bg-surface-container-lowest rounded flex items-end px-1 py-1">
+              <div class="flex-1 bg-outline-variant/20 h-2 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-3 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-4 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-3 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-5 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-tertiary h-6 mx-px rounded-t-sm"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between items-end">
+              <span class="text-xs text-on-surface-variant font-medium">Baltic Dry Index</span>
+              <span class="text-sm font-bold">1,824.00 <span class="text-tertiary text-[10px] ml-1">▲ 2.8%</span></span>
+            </div>
+            <div class="h-8 w-full bg-surface-container-lowest rounded flex items-end px-1 py-1">
+              <div class="flex-1 bg-outline-variant/20 h-4 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-2 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-3 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-5 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-outline-variant/20 h-6 mx-px rounded-t-sm"></div>
+              <div class="flex-1 bg-tertiary h-7 mx-px rounded-t-sm"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glossary Widget -->
+      <div class="p-6 rounded-xl bg-surface-container-low">
+        <h4 class="text-sm font-bold text-primary mb-6 flex items-center gap-2 uppercase tracking-wider">
+          <span class="material-symbols-outlined text-sm">menu_book</span>
+          AX Glossary
+        </h4>
+        <div class="grid grid-cols-2 gap-3">
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">CBM</span>
+            <span class="text-[10px] text-on-surface-variant">Cubic Meter</span>
+          </a>
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">TEU</span>
+            <span class="text-[10px] text-on-surface-variant">20ft Container</span>
+          </a>
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">LLM</span>
+            <span class="text-[10px] text-on-surface-variant">Large Lang Model</span>
+          </a>
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">RAG</span>
+            <span class="text-[10px] text-on-surface-variant">Gen AI Retrieval</span>
+          </a>
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">FCL</span>
+            <span class="text-[10px] text-on-surface-variant">Full Container</span>
+          </a>
+          <a class="p-3 bg-surface-container-lowest rounded-lg text-center hover:ring-1 hover:ring-secondary transition-all cursor-pointer">
+            <span class="text-sm font-bold text-primary block">BDI</span>
+            <span class="text-[10px] text-on-surface-variant">Baltic Dry Index</span>
+          </a>
+        </div>
+        <button class="w-full mt-6 text-xs text-secondary font-bold text-center hover:underline">View All Terms</button>
+      </div>
+
+      <!-- Newsletter Widget -->
+      <div class="p-8 rounded-xl bg-primary-container text-on-primary-container">
+        <h4 class="text-xl font-headline font-bold mb-4 italic text-white">Weekly Insights</h4>
+        <p class="text-sm opacity-80 mb-6 text-on-primary-container">Receive the latest logistics AI trends directly in your inbox every Monday.</p>
+        <input class="w-full bg-white/10 border-none rounded-lg p-3 text-sm placeholder:text-white/40 focus:ring-1 focus:ring-secondary mb-3 text-white" placeholder="email@address.com" type="email"/>
+        <button class="w-full bg-secondary text-white py-3 rounded-lg font-bold text-sm hover:opacity-90 active:scale-95 transition-all">Subscribe Now</button>
+      </div>
+
+      <!-- Related Links -->
+      <div class="p-6 rounded-xl bg-surface-container-low">
+        <h4 class="text-sm font-bold text-primary mb-4 uppercase tracking-wider">관련 페이지</h4>
+        <div class="space-y-3">
+          <a href="cases.html" class="flex items-center gap-2 text-sm text-on-surface-variant hover:text-secondary transition-colors">
+            <span class="material-symbols-outlined text-sm">folder_open</span> 물류 AX 사례
+          </a>
+          <a href="curriculum.html" class="flex items-center gap-2 text-sm text-on-surface-variant hover:text-secondary transition-colors">
+            <span class="material-symbols-outlined text-sm">school</span> 커리큘럼
+          </a>
+          <a href="apply.html" class="flex items-center gap-2 text-sm text-on-surface-variant hover:text-secondary transition-colors">
+            <span class="material-symbols-outlined text-sm">edit_document</span> 수강 신청
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="w-full border-t border-black/5 bg-[#F4F4F2]">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+    <div class="space-y-6">
+      <a href="index.html" class="text-xl font-headline font-black text-primary">AX Academy</a>
+      <p class="text-sm text-slate-600 leading-relaxed">The Intellectual Architect of Logistics AI. Empowering the next generation of logistics professionals with cutting-edge intelligence.</p>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Programs</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="hover:text-primary transition-colors" href="curriculum.html">4주 마스터 과정</a></li>
+        <li><a class="hover:text-primary transition-colors" href="about.html">AX 아카데미 소개</a></li>
+        <li><a class="hover:text-primary transition-colors" href="apply.html">기업 교육 문의</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Resources</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="hover:text-primary transition-colors" href="cases.html">물류 AX 사례</a></li>
+        <li><a class="text-secondary underline" href="insights.html">물류 및 산업 동향</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Connect</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+        <li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+        <li class="flex gap-4 pt-4">
+          <span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary">share</span>
+          <span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary">mail</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-black/5 py-8 text-center">
+    <p class="text-xs text-slate-500">© 2024 AX Academy. The Intellectual Architect of Logistics AI.</p>
+  </div>
+</footer>
+</body>
+</html>

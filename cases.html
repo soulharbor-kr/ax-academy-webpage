@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>물류 AX 사례 | AX Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "secondary-container": "#fecb97",
+          "surface-container": "#eeeeec",
+          "outline-variant": "#c2c7cc",
+          "surface-container-low": "#f4f4f2",
+          "outline": "#72787c",
+          "surface-container-high": "#e8e8e6",
+          "surface-container-highest": "#e2e3e1",
+          "on-background": "#1a1c1b",
+          "surface-container-lowest": "#ffffff",
+          "on-primary-container": "#85a4b8",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#accbe0",
+          "background": "#f9f9f7",
+          "secondary": "#7c572d",
+          "on-secondary": "#ffffff",
+          "primary-container": "#1b3a4b",
+          "surface": "#f9f9f7",
+          "on-surface": "#1a1c1b",
+          "primary": "#012435",
+          "on-surface-variant": "#42474c",
+          "tertiary": "#002627",
+          "tertiary-container": "#003e3f",
+          "on-tertiary-container": "#62acad",
+        },
+        fontFamily: {
+          "headline": ["Newsreader", "serif"],
+          "body": ["Inter", "sans-serif"],
+          "label": ["Inter", "sans-serif"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  body { font-family: 'Inter', sans-serif; background-color: #f9f9f7; color: #1a1c1b; }
+</style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container">
+
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-[#F9F9F7]/85 backdrop-blur-xl shadow-sm">
+  <div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+    <a href="index.html" class="text-2xl font-headline font-bold text-primary">AX Academy</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="about.html">AX 아카데미 소개</a>
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="curriculum.html">커리큘럼</a>
+      <a class="text-secondary font-bold border-b-2 border-secondary pb-1 text-sm" href="cases.html">물류 AX 사례</a>
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="insights.html">물류 및 산업 동향</a>
+    </div>
+    <a href="apply.html" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-medium hover:opacity-90 active:scale-95 transition-all text-sm">수강 신청하기</a>
+  </div>
+</nav>
+
+<main class="max-w-screen-2xl mx-auto px-6 py-12">
+
+  <!-- Page Header -->
+  <section class="mb-20 pt-12">
+    <div class="max-w-4xl">
+      <span class="text-secondary font-bold tracking-widest text-xs uppercase mb-4 block">Case Studies</span>
+      <h1 class="font-headline text-5xl md:text-7xl text-primary leading-tight mb-8 italic">
+        물류 현장에서<br/>검증된 AX 솔루션
+      </h1>
+      <p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+        수강생들이 실제 현업에서 구축하고 배포한 AI 자동화 사례를 소개합니다. 이론을 넘어 현장에서 작동하는 솔루션들입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Case -->
+  <section class="mb-20">
+    <div class="relative group overflow-hidden rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+        <div class="relative h-[400px] lg:h-[560px] overflow-hidden">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaoQ3xq8srVH6peD__guY4bEcP3OgQVpu7ihBj_Xg9vD_VKmyc-PN_kQIhkkr0wBykggN36mUBKQ9fqFdYNcd5SWPvbSg0DKgTNoV24lDCmW0rRpOXbm6aha_mzl55lxNq9klrY89vvaMYy7BnNowA14XARgChKYadQOPal_f92v_3z-sVEkoCk8efkOdcwSdDmyMo_uAfn-NZ_OFd3Iz3-Box75EtniL67iG4rMLJUvRmUeJ94daE5YzP6BWdKHbaVIaGVjo2bxs"
+            alt="컨테이너 터미널"/>
+          <div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+        </div>
+        <div class="p-8 lg:p-16 flex flex-col justify-center bg-surface-container-lowest">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="px-3 py-1 bg-tertiary/10 text-tertiary rounded-full text-xs font-bold tracking-wider uppercase">Featured Case</span>
+            <span class="text-on-surface-variant text-sm">2024년 10월</span>
+          </div>
+          <h2 class="text-4xl lg:text-5xl font-headline font-bold text-primary leading-tight mb-8 italic">
+            Morning Briefing 자동화: 물류 뉴스 AI 분석 시스템
+          </h2>
+          <p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+            글로벌 물류 뉴스, 유가, 선복 데이터를 매일 새벽 AI가 자동 수집·분석하여 팀 슬랙으로 브리핑을 전송하는 n8n 기반 자동화 솔루션. 정보 수집 시간 90% 절감 달성.
+          </p>
+          <div class="grid grid-cols-3 gap-4 mb-8">
+            <div class="text-center">
+              <div class="text-3xl font-headline font-bold text-secondary">90%</div>
+              <div class="text-xs text-on-surface-variant mt-1">시간 절감</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-headline font-bold text-secondary">24/7</div>
+              <div class="text-xs text-on-surface-variant mt-1">자동 운영</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-headline font-bold text-secondary">500+</div>
+              <div class="text-xs text-on-surface-variant mt-1">일일 소스</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 text-secondary font-bold cursor-pointer group">
+            <span>자세히 보기</span>
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases Grid -->
+  <section class="mb-20">
+    <div class="flex items-center justify-between mb-10">
+      <h2 class="text-3xl font-headline text-primary">전체 사례 보기</h2>
+      <div class="flex gap-2">
+        <button class="px-4 py-2 rounded-full bg-primary text-white text-sm font-medium">전체</button>
+        <button class="px-4 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant text-sm font-medium transition-colors">자동화</button>
+        <button class="px-4 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant text-sm font-medium transition-colors">예측 분석</button>
+        <button class="px-4 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant text-sm font-medium transition-colors">챗봇</button>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+      <!-- Case 1 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFjDk6nz0frcM22DfqabBXNgwi0GjXznjRdPrZKEhsXELy-bgjmEEP8h-8sVeJjo__KqysZwmqnJEUkXrbJ5c2HAB12sMC9rNPTOF7IoFTeRHHjxN772Re6TWoHCBYT6KhyzT82woA9j3D0DXMnJuhYa1niaFM7FIZMYmp7aUtU1N_GttRkPoxyI4NIEHuaUZ2Vgvnn1VhVEYmtM-jCeoQaVOjVGNkE-u5ISr0U2iRuua1HIEUN2iGtVW_QDykGPXWKXFTkF1_3S0"
+            alt="데이터 대시보드"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">자동화 · n8n</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            포워딩 견적 자동화 에이전트
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            이메일과 PDF로 수신되는 견적 요청을 자동 파싱하여 ERP 시스템에 연동, 최적 운임을 즉시 산출하는 AI 에이전트.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">G포워딩 · 수강 12기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 2 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLwzoiydPwSnDjTvGqGSvUwT6PTamV6nSl1UnEuMsAGi2lMqf4Hfi1hvhCHQq8ZIv1_Hocr32LJyPsOwnasqkTQVMWQwpm3CPXXKJd9LPrP5OdgfRsIiWuMORQgh4QHUqay_vR8PVEK5MOD4IyuFFuKkfFBS1G-P3Zxv17XAjWbFTQjq1a7sR3by7HpdHnRabqVxywTLI8zl-PshsebItPxKpNVp6H1Hr5YtzLL5_1UW1FY8iuDe8jIDPugAOXav5k4ozz-6ulIrM"
+            alt="AI 네트워크"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">챗봇 · RAG</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            사내 물류 지식 베이스 챗봇
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            수백 페이지 분량의 운영 매뉴얼을 RAG 방식으로 학습시켜 신입 사원 온보딩 기간을 8주에서 2주로 단축.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">S물류 · 수강 11기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 3 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_anvfb7vMwat0pFNvid1SR9I9iIB-xi09_HQeYhpVGMZxd7nPjoySOIAxexuyR8oHLGMfJmocoQEUN50c-DQNpY9NUTlkeNJS_yx7LtDJ8ELCzhMFdQ9TQVZMwQZWw3s2cFYrZpoi4ORCNT-q7ysH3yLmXbAeCmtDLWWMIABgKqNkXWDiaojYgNu_ZagJPs1EraLvXcJ0ix4Jz10dgeiJCPc7zJyGoUio2jwlBTJwHgC7IG_NUCLb7Pa-iS71F9nvx3GKSRI-hDE"
+            alt="예측 분석 차트"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">예측 분석 · Supabase</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            물동량 수요 예측 대시보드
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            과거 3년치 물동량 데이터를 AI로 분석하여 월별 수요를 예측, 선복 예약 타이밍 최적화로 비용 15% 절감.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">해운 스타트업 · 수강 11기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 4 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXAkke7wrNrzU4n028raEVEzQNq31UGQ1LX5QvHNeDUgXsFJK9wSuPuidIt6W9wLExNhFexyjNz4FAve4CV7Onzr5KbmsriO8X_Kj7-7FRaBVDlTZVNaIFzDoBy4qgalgMdzUmIrPte49jczqYTCTQDXh79mguAPXbU53fCCB4uL2OEY0ev1ChCGNe6a92lRVm0YmECCj3Rcsi5vwdq28g7YJ6pagNvF4LQ2XoapI4XVgnl-OmIQHbJS7t0_LF_sdapxQYKu8KOGA"
+            alt="항공 화물"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">자동화 · 웹 배포</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            항공화물 실시간 추적 포털
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            항공사 API와 통관 데이터를 통합하여 화물 위치를 실시간으로 추적하는 웹 포털. Vercel에 배포 완료.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">항공 포워더 · 수강 10기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 5 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRKA97_IkG15DJaKSBVhXqoyZoNZ0Ar5aFgY-B_YdAqWZyAPn9wTe_z0HXbmknH7TS9KeRtsvP6NfrZDbgfb6P1bl0rnguIRMolPHC0I4nZ7Lgdk341wiSv3IZGN2kwOdJMZncldI_i5KhxNKAOkUU4FM3JwOl__zRv8amA-S6W-xIm9oXZURx2CiYZrsYUgE5Jqdd1GWk7chDOmHV8Z94aHGb2mp4gGNLtGEZ7dWiNk2eyz2EpgIJuNHOcYV9cm_9eaRvEuHP-0g"
+            alt="컨테이너 선박"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">해운 · 예측 분석</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            해운 운임 예측 알림 시스템
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            BDI, SCFI 지수를 AI로 분석하여 운임 급등 신호를 사전에 감지, 바이어에게 자동 알림을 발송하는 시스템.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">해운 브로커 · 수강 10기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 6 -->
+      <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+          <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnSbQRW7eJzNivftMjjf9g3ahpwQxO5XomLYW3F8pTlaEBNwjLOS0QMLdauIbCTcACOTf_frF42UYCRDDQtWr5hAqanGqdgWh9uZE_eWm2x1Aqzjr8PT7klmx8LGX9fQXhEa4KE6bjBXfCRxeOu3xrTqrDBnhAJYSpbI5lHrUtCj8IzSGrZhJms1kRlmswPZHqo4Q2SSgfy_JaOSh-Vshs-QWrdLNW363y9y4nBm8Mi_Huf1O4PzPSdJpRRkuOW7L3FuGRXvIlQ64"
+            alt="도로 물류"/>
+        </div>
+        <div class="p-8">
+          <span class="text-tertiary font-bold text-xs uppercase tracking-widest block mb-3">육상 · 최적화</span>
+          <h3 class="text-xl font-headline font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+            배차 경로 최적화 시스템
+          </h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+            실시간 교통 데이터와 배송지 정보를 결합하여 최적 배차 경로를 자동 생성, 연료비 20% 절감 효과 달성.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-on-surface-variant">택배사 · 수강 9기</span>
+            <div class="flex items-center gap-1 text-secondary font-bold text-sm">
+              <span>자세히</span>
+              <span class="material-symbols-outlined text-sm">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="mt-12 flex justify-center">
+      <button class="px-8 py-3 rounded-full border border-outline-variant/30 text-primary font-bold hover:bg-surface-container-low transition-colors">
+        더 많은 사례 보기
+      </button>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 mb-12">
+    <div class="bg-primary rounded-2xl p-12 md:p-20 text-center relative overflow-hidden">
+      <div class="relative z-10">
+        <h2 class="text-4xl md:text-5xl font-headline text-white mb-6">당신의 사례를 만들어 보세요</h2>
+        <p class="text-on-primary-container text-xl mb-10 max-w-2xl mx-auto">AX 아카데미에서 물류 AI 솔루션을 직접 구축하고, 다음 성공 사례의 주인공이 되세요.</p>
+        <a href="apply.html" class="inline-block px-12 py-5 bg-secondary text-white font-bold rounded-xl text-lg hover:scale-105 transition-transform shadow-lg">
+          수강 신청하기
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full border-t border-black/5 bg-[#F4F4F2]">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+    <div class="space-y-6">
+      <a href="index.html" class="text-xl font-headline font-black text-primary">AX Academy</a>
+      <p class="text-sm text-slate-600 leading-relaxed">The Intellectual Architect of Logistics AI.</p>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Programs</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="hover:text-primary transition-colors" href="curriculum.html">4주 마스터 과정</a></li>
+        <li><a class="hover:text-primary transition-colors" href="about.html">AX 아카데미 소개</a></li>
+        <li><a class="hover:text-primary transition-colors" href="apply.html">기업 교육 문의</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Resources</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="text-secondary underline" href="cases.html">물류 AX 사례</a></li>
+        <li><a class="hover:text-primary transition-colors" href="insights.html">물류 및 산업 동향</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-headline text-lg text-primary mb-6">Connect</h5>
+      <ul class="space-y-4 text-sm text-slate-600">
+        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+        <li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-black/5 py-8 text-center">
+    <p class="text-xs text-slate-500">© 2024 AX Academy. The Intellectual Architect of Logistics AI.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html class="light" lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>커리큘럼 | AX Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "secondary-container": "#fecb97",
+          "surface-container": "#eeeeec",
+          "outline-variant": "#c2c7cc",
+          "surface-container-low": "#f4f4f2",
+          "outline": "#72787c",
+          "surface-container-high": "#e8e8e6",
+          "surface-container-highest": "#e2e3e1",
+          "on-background": "#1a1c1b",
+          "surface-container-lowest": "#ffffff",
+          "on-primary-container": "#85a4b8",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#accbe0",
+          "primary-fixed": "#c8e7fd",
+          "background": "#f9f9f7",
+          "secondary": "#7c572d",
+          "on-secondary": "#ffffff",
+          "on-secondary-fixed": "#2c1700",
+          "secondary-fixed": "#ffdcbc",
+          "primary-container": "#1b3a4b",
+          "surface": "#f9f9f7",
+          "on-surface": "#1a1c1b",
+          "primary": "#012435",
+          "on-surface-variant": "#42474c",
+          "tertiary": "#002627",
+        },
+        fontFamily: {
+          "headline": ["Newsreader", "serif"],
+          "body": ["Inter", "sans-serif"],
+          "label": ["Inter", "sans-serif"]
+        },
+        borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  body { font-family: 'Inter', sans-serif; background-color: #f9f9f7; color: #1a1c1b; }
+  h1, h2, h3 { font-family: 'Newsreader', serif; }
+</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-[#F9F9F7]/85 backdrop-blur-xl shadow-sm">
+  <div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+    <a href="index.html" class="text-2xl font-serif font-bold text-primary">AX Academy</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="about.html">AX 아카데미 소개</a>
+      <a class="text-secondary font-bold border-b-2 border-secondary pb-1 text-sm" href="curriculum.html">커리큘럼</a>
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="cases.html">물류 AX 사례</a>
+      <a class="text-primary hover:text-secondary transition-colors text-sm" href="insights.html">물류 및 산업 동향</a>
+    </div>
+    <a href="apply.html" class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2.5 rounded-lg font-medium hover:opacity-90 active:scale-95 transition-all text-sm">
+      수강 신청하기
+    </a>
+  </div>
+</nav>
+
+<main class="max-w-screen-2xl mx-auto">
+  <!-- Hero Section -->
+  <section class="px-6 py-24 md:py-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-8">
+      <div class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold tracking-widest uppercase rounded">4-Week Intensive Masterclass</div>
+      <h1 class="text-6xl md:text-8xl leading-tight text-primary">물류 AI 마스터 과정: <span class="italic text-secondary">지능형 전환의 설계</span></h1>
+      <p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+        단순한 자동화를 넘어 물류 현장의 흐름을 재설계합니다. AI Basics부터 Full-stack 배포까지, 4주 만에 물류 AX 전문가로 거듭나는 커리큘럼을 확인하세요.
+      </p>
+      <div class="flex gap-4">
+        <button class="px-8 py-4 bg-primary text-white rounded-lg font-semibold text-lg hover:shadow-xl transition-shadow">브로셔 다운로드</button>
+        <a href="apply.html" class="px-8 py-4 border border-outline text-primary rounded-lg font-semibold text-lg hover:bg-surface-container-low transition-colors text-center">학습 상담 예약</a>
+      </div>
+    </div>
+    <div class="lg:col-span-5 relative">
+      <div class="aspect-square rounded-full bg-secondary/10 absolute -top-10 -right-10 w-64 h-64 blur-3xl"></div>
+      <img alt="물류 창고"
+        class="w-full h-auto rounded-xl shadow-2xl relative z-10 grayscale hover:grayscale-0 transition-all duration-700"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-yFqTKe5uQNe9lvn9LtZwxeaZpTXo8PYMolNbA7iUwa-VQ_ZoTPwYJlClKjirgpTTPyN5bmuRwCZqvM-7sfn8E6I-UMXIaHlLYjVlnWmKk0dWEaAJb7XTS9BgtqAsRgnjY7rrzInsUBTvLmsG1bp5yBI5XzZc6TzJ40YeBPnFFcJKJAnH8EfcIcLM6kDX2Tc9G5E5WWaSfr_YYY43rwUSE4q9soft0tfPKYJXS-7NQjG1rWAWuE_uKw6RQ3gP5UjcTJnB_pvYOfM"/>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="py-24 bg-surface-container-low">
+    <div class="px-6 max-w-7xl mx-auto">
+      <div class="mb-16">
+        <span class="text-secondary font-bold tracking-widest uppercase text-sm block mb-2">Roadmap</span>
+        <h2 class="text-4xl md:text-5xl text-primary">학습 타임라인</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <!-- Week 1 -->
+        <div class="group cursor-pointer">
+          <div class="bg-surface-container-lowest p-8 rounded-xl h-full shadow-sm hover:shadow-xl transition-all duration-300 border-t-4 border-primary">
+            <div class="mb-6 flex justify-between items-start">
+              <span class="text-xs font-bold text-secondary uppercase tracking-widest">Week 01</span>
+              <span class="material-symbols-outlined text-primary text-3xl">lightbulb</span>
+            </div>
+            <h3 class="text-2xl mb-4 text-primary">AI Basics</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Tools Used</p>
+                <p class="text-on-surface">ChatGPT, NotebookLM</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Schedule</p>
+                <p class="text-on-surface">물류 AI 리서치 및 프롬프트 엔지니어링</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Outcome</p>
+                <p class="text-secondary font-medium">물류 도메인 지식 AI 최적화</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Week 2 -->
+        <div class="group cursor-pointer">
+          <div class="bg-surface-container-lowest p-8 rounded-xl h-full shadow-sm hover:shadow-xl transition-all duration-300 border-t-4 border-primary/40">
+            <div class="mb-6 flex justify-between items-start">
+              <span class="text-xs font-bold text-secondary uppercase tracking-widest">Week 02</span>
+              <span class="material-symbols-outlined text-primary text-3xl">settings</span>
+            </div>
+            <h3 class="text-2xl mb-4 text-primary">n8n Automation</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Tools Used</p>
+                <p class="text-on-surface">n8n, Claude</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Schedule</p>
+                <p class="text-on-surface">노코드 워크플로우 설계 및 API 연동</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Outcome</p>
+                <p class="text-secondary font-medium">실시간 데이터 파이프라인 구축</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Week 3 -->
+        <div class="group cursor-pointer">
+          <div class="bg-surface-container-lowest p-8 rounded-xl h-full shadow-sm hover:shadow-xl transition-all duration-300 border-t-4 border-primary/40">
+            <div class="mb-6 flex justify-between items-start">
+              <span class="text-xs font-bold text-secondary uppercase tracking-widest">Week 03</span>
+              <span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+            </div>
+            <h3 class="text-2xl mb-4 text-primary">Logistics AX</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Tools Used</p>
+                <p class="text-on-surface">Supabase, SQL</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Schedule</p>
+                <p class="text-on-surface">물류 특화 커스텀 AI 모델 튜닝</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Outcome</p>
+                <p class="text-secondary font-medium">견적 및 물량 예측 시스템</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Week 4 -->
+        <div class="group cursor-pointer">
+          <div class="bg-surface-container-lowest p-8 rounded-xl h-full shadow-sm hover:shadow-xl transition-all duration-300 border-t-4 border-primary/40">
+            <div class="mb-6 flex justify-between items-start">
+              <span class="text-xs font-bold text-secondary uppercase tracking-widest">Week 04</span>
+              <span class="material-symbols-outlined text-primary text-3xl">rocket_launch</span>
+            </div>
+            <h3 class="text-2xl mb-4 text-primary">Full-stack / Deployment</h3>
+            <div class="space-y-4 text-sm">
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Tools Used</p>
+                <p class="text-on-surface">Next.js, Railway, Vercel</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Schedule</p>
+                <p class="text-on-surface">웹 인터페이스 구현 및 클라우드 배포</p>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface/60 uppercase text-[10px] tracking-wider mb-1">Outcome</p>
+                <p class="text-secondary font-medium">실 서비스 배포 및 포트폴리오 완성</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="py-24 px-6 bg-surface">
+    <div class="max-w-7xl mx-auto text-center mb-16">
+      <h2 class="text-4xl text-primary mb-4">Tools We Use</h2>
+      <p class="text-on-surface-variant max-w-xl mx-auto">글로벌 테크 기업에서 검증된 최신 스택을 활용하여 물류 인프라를 혁신합니다.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6 max-w-6xl mx-auto">
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform text-sm">n8n</div>
+        <span class="text-xs font-bold text-primary tracking-widest">N8N</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform italic">N</div>
+        <span class="text-xs font-bold text-primary tracking-widest">NOTEBOOKLM</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-[#D97757] rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">C</div>
+        <span class="text-xs font-bold text-primary tracking-widest">CLAUDE</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-[#10a37f] rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">G</div>
+        <span class="text-xs font-bold text-primary tracking-widest">CHATGPT</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">N</div>
+        <span class="text-xs font-bold text-primary tracking-widest">NEXT.JS</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-[#3ecf8e] rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">S</div>
+        <span class="text-xs font-bold text-primary tracking-widest">SUPABASE</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-[#181717] rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">G</div>
+        <span class="text-xs font-bold text-primary tracking-widest">GITHUB</span>
+      </div>
+      <div class="flex flex-col items-center justify-center p-6 bg-surface-container-low rounded-xl group hover:bg-white transition-all">
+        <div class="w-12 h-12 bg-[#0b0d0e] rounded-lg flex items-center justify-center mb-4 text-white font-bold group-hover:scale-110 transition-transform">R</div>
+        <span class="text-xs font-bold text-primary tracking-widest">RAILWAY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You'll Build Section -->
+  <section class="py-24 px-6 bg-primary-container">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="text-on-primary-container font-bold tracking-widest uppercase text-sm block mb-2">Deliverables</span>
+          <h2 class="text-4xl md:text-5xl font-headline text-white">무엇을 만들게 되나요?</h2>
+        </div>
+        <p class="max-w-md text-on-primary-container/80 text-lg">실무 현장에서 즉시 활용 가능한 4가지 핵심 AI 프로젝트를 완성합니다.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="flex gap-6 p-8 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors group">
+          <div class="text-secondary text-5xl font-headline italic opacity-50">01</div>
+          <div>
+            <h3 class="text-2xl mb-3 text-white">Morning Briefing System</h3>
+            <p class="text-on-primary-container leading-relaxed">매일 아침 전 세계 물류 뉴스, 유가 변화, 선적 현황을 요약하여 대시보드와 슬랙으로 보고하는 자동화 에이전트.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 p-8 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors group">
+          <div class="text-secondary text-5xl font-headline italic opacity-50">02</div>
+          <div>
+            <h3 class="text-2xl mb-3 text-white">Quotation Automation</h3>
+            <p class="text-on-primary-container leading-relaxed">비정형 이메일과 PDF 견적 요청서를 분석하여 ERP 데이터로 자동 변환하고 최적 운임을 산출하는 지능형 모듈.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 p-8 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors group">
+          <div class="text-secondary text-5xl font-headline italic opacity-50">03</div>
+          <div>
+            <h3 class="text-2xl mb-3 text-white">AI Training Chatbot</h3>
+            <p class="text-on-primary-container leading-relaxed">사내 규정과 물류 매뉴얼을 학습(RAG)시켜 신입 사원도 전문가처럼 고객 응대가 가능한 전용 지식 베이스 챗봇.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 p-8 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors group">
+          <div class="text-secondary text-5xl font-headline italic opacity-50">04</div>
+          <div>
+            <h3 class="text-2xl mb-3 text-white">Logistics Company Website</h3>
+            <p class="text-on-primary-container leading-relaxed">AI 기능이 통합된 차세대 포워딩/물류 서비스 웹사이트를 직접 구축하고 글로벌 클라우드에 배포.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl text-primary font-headline italic">Student Reviews</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 bg-surface-container-low rounded-xl">
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="text-on-surface mb-6 leading-relaxed italic">"현업에서 반복되던 엑셀 업무를 n8n으로 자동화했습니다. 이제는 AI가 퇴근 시간을 앞당겨줍니다."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">K</div>
+            <span class="text-sm font-bold text-primary">김OO 매니저, 글로벌 물류사</span>
+          </div>
+        </div>
+        <div class="p-8 bg-surface-container-low rounded-xl">
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="text-on-surface mb-6 leading-relaxed italic">"개발자가 아니어도 고성능 AI 툴을 다룰 수 있게 된다는 것이 가장 큰 매력이었습니다. 실무 중심적입니다."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">L</div>
+            <span class="text-sm font-bold text-primary">이OO 팀장, 이커머스 풀필먼트</span>
+          </div>
+        </div>
+        <div class="p-8 bg-surface-container-low rounded-xl">
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="text-on-surface mb-6 leading-relaxed italic">"물류 특화 커리큘럼은 AX 아카데미가 유일합니다. 단순히 AI를 배우는 게 아니라 '어디에 쓸지'를 알려줍니다."</p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">P</div>
+            <span class="text-sm font-bold text-primary">박OO 대표, 포워딩 스타트업</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-24 px-6 text-center">
+    <div class="max-w-4xl mx-auto bg-surface-container-lowest p-16 rounded-[2rem] shadow-2xl shadow-primary/5">
+      <h2 class="text-5xl text-primary mb-6">시작할 준비가 되셨나요?</h2>
+      <p class="text-xl text-on-surface-variant mb-10 leading-relaxed">다음 기수는 한정된 인원으로 진행됩니다. 지금 바로 지원하여 물류의 미래를 함께 설계하세요.</p>
+      <a href="apply.html" class="inline-block px-12 py-5 bg-gradient-to-r from-primary to-primary-container text-white rounded-xl text-xl font-bold hover:scale-105 transition-transform active:scale-95 shadow-lg shadow-primary/20">
+        지금 4주 마스터 과정 신청하기
+      </a>
+      <p class="mt-6 text-sm text-on-surface/50">선착순 마감 임박 · 기업 단체 할인 가능</p>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="w-full border-t border-black/5 bg-[#F4F4F2]">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+    <div class="col-span-2 space-y-4">
+      <a href="index.html" class="text-xl font-serif font-black text-primary block">AX Academy</a>
+      <p class="text-slate-600 text-sm max-w-sm leading-relaxed">© 2024 AX Academy. The Intellectual Architect of Logistics AI. We empower the next generation of logistics experts with cutting-edge AI skills.</p>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-serif text-lg text-primary">Menu</h4>
+      <nav class="flex flex-col gap-2">
+        <a class="text-slate-600 hover:text-primary transition-colors text-sm" href="about.html">AX 아카데미 소개</a>
+        <a class="text-secondary underline text-sm" href="curriculum.html">커리큘럼</a>
+        <a class="text-slate-600 hover:text-primary transition-colors text-sm" href="cases.html">물류 AX 사례</a>
+      </nav>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-serif text-lg text-primary">Resources</h4>
+      <nav class="flex flex-col gap-2">
+        <a class="text-slate-600 hover:text-primary transition-colors text-sm" href="#">Privacy Policy</a>
+        <a class="text-slate-600 hover:text-primary transition-colors text-sm" href="#">Terms of Service</a>
+        <a class="text-slate-600 hover:text-primary transition-colors text-sm" href="#">Partner Portal</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
